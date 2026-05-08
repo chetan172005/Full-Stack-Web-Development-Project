@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PHP Q2 Source Code</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+
+            background:
+            linear-gradient(
+                135deg,
+                #020617,
+                #0f172a,
+                #1e293b
+            );
+
+            color:#00e5ff;
+
+            font-family:Consolas;
+
+            min-height:100vh;
+
+            padding:30px;
+        }
+
+        h1{
+
+            text-align:center;
+
+            color:#ffb703;
+
+            margin-bottom:30px;
+
+            text-shadow:
+            0 0 10px #ffb703,
+            0 0 20px #ff8800;
+        }
+
+        .code-box{
+
+            background:#020617;
+
+            border:2px solid #00e5ff;
+
+            border-radius:20px;
+
+            padding:25px;
+
+            overflow:auto;
+
+            box-shadow:
+            0 0 20px #00e5ff;
+        }
+
+        pre{
+
+            white-space:pre-wrap;
+
+            color:#e2e8f0;
+
+            font-size:14px;
+
+            line-height:1.5;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1> PHP Q2 Source Code</h1>
+
+    <div class="code-box">
+
+<pre>
+
+&lt;?php
+
+setcookie(
+    "username",
+    "Anirudh",
+    time()+3600
+);
+
+?&gt;
+
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+
+&lt;head&gt;
+
+&lt;title&gt;Cookies Example&lt;/title&gt;
+
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;h1&gt;
+
+&lt;?php
+
+if(isset($_COOKIE['username'])){
+
+    echo "Cookie Value: "
+    . $_COOKIE['username'];
+}
+
+else{
+
+    echo "Cookie Not Set";
+}
+
+?&gt;
+
+&lt;/h1&gt;
+
+&lt;/body&gt;
+
+&lt;/html&gt;
+
+</pre>
+
+    </div>
+
+</body>
+
+</html>
